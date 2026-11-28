@@ -1,0 +1,12 @@
+{
+  "ads_enabled": true,
+  "banner_enabled": true,
+  "interstitial_enabled": true,
+  "native_enabled": true,
+  "rewarded_enabled": true,
+  "interstitial_cooldown_minutes": 3,
+  "interstitial_max_per_session": 1,
+  "native_ad_interval": 8,
+  "free_compare_limit": 3,
+  "ambang_notifikasi_default": 0.10
+}
